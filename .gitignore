@@ -1,0 +1,30 @@
+# Arquivos compilados
+*.o
+*.a
+bin/
+*.out
+
+# Arquivos de teste gerados
+test*.out
+test*.mmu.out
+
+# Arquivos do MMU
+mmu.sock
+mmu.pmem.img.*
+mmu.log.*
+uvm.log.*
+
+# Arquivos de core dump
+vgcore.*
+core
+
+# Arquivos temporários
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Arquivos do editor
+.vscode/
+.idea/
+
